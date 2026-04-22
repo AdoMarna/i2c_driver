@@ -1,0 +1,14 @@
+# ESP-IDF SDK config defaults for the I2C driver project
+# These settings are merged into sdkconfig at build time
+
+# Use 80 MHz APB clock (default, required for our timing calculations)
+CONFIG_ESP32_DEFAULT_CPU_FREQ_MHZ=240
+CONFIG_ESP32_RTC_CLK_SRC_INT_RC=y
+
+# Disable hardware I2C driver — we do not want the IDF I2C driver to
+# interfere with our direct register access
+CONFIG_I2C_ENABLE_DEBUG_LOG=n
+
+# Logging level: INFO during development
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LOG_DEFAULT_LEVEL=3
